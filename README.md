@@ -44,9 +44,9 @@ I am a software engineer obsessed with DevOps, Serverless, Kubernetes, and latel
 
 #### 👷 I'm currently working on
 
-- [dirien/my-claude-apm-setup](https://github.com/dirien/my-claude-apm-setup) - A self-contained APM-managed Claude Code &#43; Codex setup — pinned skills, agents, guardrail hooks, MCP, LSP, and single-source generated context. (1 day ago)
-- [dirien/pulumi-docker-agent](https://github.com/dirien/pulumi-docker-agent) - Pulumi provider for Docker Agent: typed agent configs, OCI-shared agents, in-process agent runs (3 days ago)
-- [dirien/acme-commerce](https://github.com/dirien/acme-commerce) - Demo monorepo for background coding agents: two Go microservices, API-first, strict lint (4 days ago)
+- [dirien/my-claude-apm-setup](https://github.com/dirien/my-claude-apm-setup) - A self-contained APM-managed Claude Code &#43; Codex setup — pinned skills, agents, guardrail hooks, MCP, LSP, and single-source generated context. (2 days ago)
+- [dirien/pulumi-docker-agent](https://github.com/dirien/pulumi-docker-agent) - Pulumi provider for Docker Agent: typed agent configs, OCI-shared agents, in-process agent runs (4 days ago)
+- [dirien/acme-commerce](https://github.com/dirien/acme-commerce) - Demo monorepo for background coding agents: two Go microservices, API-first, strict lint (5 days ago)
 - [pulumi-labs/pulumi-exporter](https://github.com/pulumi-labs/pulumi-exporter) - OpenTelemetry Pulumi Cloud metrics exporter (1 week ago)
 - [dirien/minecraft-prometheus-exporter](https://github.com/dirien/minecraft-prometheus-exporter) - Minecraft Prometheus exporter (1 week ago)
 
@@ -60,16 +60,16 @@ I am a software engineer obsessed with DevOps, Serverless, Kubernetes, and latel
 
 #### ⭐ Latest repositories I starred
 
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran. - 1783 stars
 - [quarkusio/quarkus-workshop-langchain4j](https://github.com/quarkusio/quarkus-workshop-langchain4j) - Quarkus LangChain4J Workshop that demonstrates both single AI service capabilities and Agentic AI orchestration - 119 stars
 - [Azure/kars](https://github.com/Azure/kars) - Agent Reference Stack for Kubernetes (kars) - an open source stack from Microsoft for running AI agents safely on Kubernetes. Multi-runtime, Foundry-aware, hardened per-agent sandboxes, governed egress, end-to-end encrypted inter-agent mesh. - 49 stars
 - [K8squad/K8squad](https://github.com/K8squad/K8squad) -  - 6 stars
 - [apkg-ai/shepherd](https://github.com/apkg-ai/shepherd) - Visualisation for long tasks, with multiples steps based on bbq - 4 stars
 - [apkg-ai/cli](https://github.com/apkg-ai/cli) - APKG cli - 3 stars
-- [praxis-proxy/praxis](https://github.com/praxis-proxy/praxis) - AI and cloud-native proxy server and framework - 127 stars
+- [praxis-proxy/praxis](https://github.com/praxis-proxy/praxis) - AI and cloud-native proxy server and framework - 128 stars
 - [praxis-proxy/ai](https://github.com/praxis-proxy/ai) - AI Gateway - 53 stars
 - [redhat-et/praxis-ai](https://github.com/redhat-et/praxis-ai) - AI Gateway - 6 stars
-- [Mesh-LLM/mesh-llm](https://github.com/Mesh-LLM/mesh-llm) - Distributed AI/LLM for the people. Share compute privately or publicly to power your agents and chat. - 4291 stars
-- [zqiren/Orbital](https://github.com/zqiren/Orbital) - Context is yours. Agents are replaceable. - 1276 stars
+- [Mesh-LLM/mesh-llm](https://github.com/Mesh-LLM/mesh-llm) - Distributed AI/LLM for the people. Share compute privately or publicly to power your agents and chat. - 4295 stars
 
 #### 👥 Latest follower
 
