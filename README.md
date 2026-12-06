@@ -44,32 +44,32 @@ I am a software engineer obsessed with DevOps, Serverless, Kubernetes, and latel
 
 #### 👷 I'm currently working on
 
-- [dirien/my-claude-apm-setup](https://github.com/dirien/my-claude-apm-setup) - A self-contained APM-managed Claude Code &#43; Codex setup — pinned skills, agents, guardrail hooks, MCP, LSP, and single-source generated context. (2 days ago)
-- [dirien/pulumi-docker-agent](https://github.com/dirien/pulumi-docker-agent) - Pulumi provider for Docker Agent: typed agent configs, OCI-shared agents, in-process agent runs (4 days ago)
-- [dirien/acme-commerce](https://github.com/dirien/acme-commerce) - Demo monorepo for background coding agents: two Go microservices, API-first, strict lint (5 days ago)
-- [pulumi-labs/pulumi-exporter](https://github.com/pulumi-labs/pulumi-exporter) - OpenTelemetry Pulumi Cloud metrics exporter (1 week ago)
-- [dirien/minecraft-prometheus-exporter](https://github.com/dirien/minecraft-prometheus-exporter) - Minecraft Prometheus exporter (1 week ago)
+- [dirien/minectl-sdk](https://github.com/dirien/minectl-sdk) - SDK for every minectl product (1 day ago)
+- [dirien/minectl](https://github.com/dirien/minectl) - minectl 🗺  is a cli for creating Minecraft server on different cloud provider. (1 day ago)
+- [dirien/minectl-fn](https://github.com/dirien/minectl-fn) - minectl 🗺 FaaS library (1 day ago)
+- [dirien/my-claude-apm-setup](https://github.com/dirien/my-claude-apm-setup) - A self-contained APM-managed Claude Code &#43; Codex setup — pinned skills, agents, guardrail hooks, MCP, LSP, and single-source generated context. (3 days ago)
+- [dirien/pulumi-docker-agent](https://github.com/dirien/pulumi-docker-agent) - Pulumi provider for Docker Agent: typed agent configs, OCI-shared agents, in-process agent runs (5 days ago)
 
 #### 🚀 Latest releases I contributed to
 
+- [dirien/minectl-sdk](https://github.com/dirien/minectl-sdk) ([v0.23.0](https://github.com/dirien/minectl-sdk/releases/tag/v0.23.0), 1 day ago) - SDK for every minectl product
 - [pulumi-labs/pulumi-exporter](https://github.com/pulumi-labs/pulumi-exporter) ([v0.1.9](https://github.com/pulumi-labs/pulumi-exporter/releases/tag/v0.1.9), 1 week ago) - OpenTelemetry Pulumi Cloud metrics exporter
 - [dirien/infrastructure-sandbox-kit](https://github.com/dirien/infrastructure-sandbox-kit) ([v0.11.1](https://github.com/dirien/infrastructure-sandbox-kit/releases/tag/v0.11.1), 1 week ago) - Docker Sandboxes template &#43; kit: an IaC (Pulumi/Terraform/OpenTofu &#43; AWS/Azure/GCP CLIs) Claude Code workstation with APM baked into the agent home.
 - [dirien/my-claude-apm-setup](https://github.com/dirien/my-claude-apm-setup) ([v0.7.0](https://github.com/dirien/my-claude-apm-setup/releases/tag/v0.7.0), 1 week ago) - A self-contained APM-managed Claude Code &#43; Codex setup — pinned skills, agents, guardrail hooks, MCP, LSP, and single-source generated context.
 - [dirien/skill-ci](https://github.com/dirien/skill-ci) ([v0.12.1](https://github.com/dirien/skill-ci/releases/tag/v0.12.1), 1 week ago) - CI for agent skills on Kubernetes: Harbor, NVIDIA SkillEvaluator and Agent Sandbox, triggered by skill pushes and model changes
-- [pulumi-labs/pulumi-twilio](https://github.com/pulumi-labs/pulumi-twilio) ([v0.8.5](https://github.com/pulumi-labs/pulumi-twilio/releases/tag/v0.8.5), 2 weeks ago) - Pulumi provider for twilio (experimental, generated mirror of pulumi/autoregistry; do not edit by hand)
 
 #### ⭐ Latest repositories I starred
 
-- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran. - 1783 stars
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran. - 2628 stars
 - [quarkusio/quarkus-workshop-langchain4j](https://github.com/quarkusio/quarkus-workshop-langchain4j) - Quarkus LangChain4J Workshop that demonstrates both single AI service capabilities and Agentic AI orchestration - 119 stars
 - [Azure/kars](https://github.com/Azure/kars) - Agent Reference Stack for Kubernetes (kars) - an open source stack from Microsoft for running AI agents safely on Kubernetes. Multi-runtime, Foundry-aware, hardened per-agent sandboxes, governed egress, end-to-end encrypted inter-agent mesh. - 49 stars
 - [K8squad/K8squad](https://github.com/K8squad/K8squad) -  - 6 stars
 - [apkg-ai/shepherd](https://github.com/apkg-ai/shepherd) - Visualisation for long tasks, with multiples steps based on bbq - 4 stars
 - [apkg-ai/cli](https://github.com/apkg-ai/cli) - APKG cli - 3 stars
 - [praxis-proxy/praxis](https://github.com/praxis-proxy/praxis) - AI and cloud-native proxy server and framework - 128 stars
-- [praxis-proxy/ai](https://github.com/praxis-proxy/ai) - AI Gateway - 53 stars
+- [praxis-proxy/ai](https://github.com/praxis-proxy/ai) - AI Gateway - 52 stars
 - [redhat-et/praxis-ai](https://github.com/redhat-et/praxis-ai) - AI Gateway - 6 stars
-- [Mesh-LLM/mesh-llm](https://github.com/Mesh-LLM/mesh-llm) - Distributed AI/LLM for the people. Share compute privately or publicly to power your agents and chat. - 4295 stars
+- [Mesh-LLM/mesh-llm](https://github.com/Mesh-LLM/mesh-llm) - Distributed AI/LLM for the people. Share compute privately or publicly to power your agents and chat. - 4303 stars
 
 #### 👥 Latest follower
 
@@ -90,29 +90,6 @@ I am a software engineer obsessed with DevOps, Serverless, Kubernetes, and latel
 ## 🎓 Certificates & Trainings
 
 <!--START_SECTION:badges-->
-<a href="https://www.credly.com/badges/6de86e50-7635-431e-8fa5-c321aea983f9" title="Speaker: KubeCon + CloudNativeCon North America 2026"><img src="https://images.credly.com/size/80x80/images/37d232d4-7474-4eb2-9ab7-9333c4ab2804/blob" alt="Speaker: KubeCon + CloudNativeCon North America 2026" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/8d2c61c5-555a-4cec-8373-6b404c46a2bc" title="KCD Texas 2026: Speaker"><img src="https://images.credly.com/size/80x80/images/c5e282e7-b3f9-47f7-a19c-9960122990c5/blob" alt="KCD Texas 2026: Speaker" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/e093fff3-cc24-4c30-b79c-e5ead3b8b207" title="Speaker - KCD Suisse Romande 2025"><img src="https://images.credly.com/size/80x80/images/6b0d293e-574e-430d-a92f-b26ae5100f43/blob" alt="Speaker - KCD Suisse Romande 2025" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/e6023297-1339-4b94-91e0-d200fab3498f" title="Speaker at Cloud Native Denmark 2025 Aarhus"><img src="https://images.credly.com/size/80x80/images/59e7f5b1-5be0-4512-a023-bf1cbd136609/blob" alt="Speaker at Cloud Native Denmark 2025 Aarhus" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/9553cee5-f3b3-4978-a041-d076d73069e6" title="Speaker - KCD Sofia 2025"><img src="https://images.credly.com/size/80x80/images/38f79b07-67de-4d0c-bd80-3be0050f958e/blob" alt="Speaker - KCD Sofia 2025" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/7d8386d2-1df9-4f46-8bcb-87cc474e545b" title="Speaker: WasmCon 2024"><img src="https://images.credly.com/size/80x80/images/8db81a62-2bd7-4afd-a041-65f0eea57c3f/blob" alt="Speaker: WasmCon 2024" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/73110e58-46f4-4af6-ac1c-9e3a1359b87d" title="ArgoCon NA 2024 Speaker Badge"><img src="https://images.credly.com/size/80x80/images/d6e43cba-214b-4b68-801e-6f17304aa5bf/blob" alt="ArgoCon NA 2024 Speaker Badge" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/26314a98-1f37-4342-906a-295b1c5096c8" title="Speaker - KCD Washington DC 2024"><img src="https://images.credly.com/size/80x80/images/1ca55cae-1529-4e01-940d-4600ba97b857/blob" alt="Speaker - KCD Washington DC 2024" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/803e5b78-a4b6-47ba-bdc3-0b947be6a1c9" title="Speaker - Continuous Delivery Mini Summit 2024"><img src="https://images.credly.com/size/80x80/images/2738acec-9405-4558-bd0c-64353c852d58/image.png" alt="Speaker - Continuous Delivery Mini Summit 2024" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/68694bc0-ef3b-443f-9a2f-0eddd116924d" title="Speaker - KCD Istanbul 2024"><img src="https://images.credly.com/size/80x80/images/26e04592-19c5-4393-875f-1724f3fc26de/image.png" alt="Speaker - KCD Istanbul 2024" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/d9a7a54d-7a8d-4937-b2f2-188d04dbd364" title="Speaker: KubeCon + CloudNativeCon + Open Source Summit China 2023"><img src="https://images.credly.com/size/80x80/images/23f11122-3a84-4796-9854-6cbdae8a73bf/image.png" alt="Speaker: KubeCon + CloudNativeCon + Open Source Summit China 2023" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/2272b1df-3087-4044-b7e3-a1842dbff6a5" title="Cilium Cluster Mesh"><img src="https://images.credly.com/size/80x80/images/00f31c5d-eb40-458f-aa11-22e9ff35deb7/tempfile20250605-95-6sagl8.png" alt="Cilium Cluster Mesh" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/68bb9d11-b199-4a00-a3c8-c282d7ddbde5" title="Cilium Gateway API"><img src="https://images.credly.com/size/80x80/images/c8229ec6-54c3-420f-8453-12a0e0596c8c/tempfile20250605-57-c5zt7d.png" alt="Cilium Gateway API" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/0a7cbad3-9136-4a86-a573-e0af4a39b5ca" title="Cilium Ingress Controller"><img src="https://images.credly.com/size/80x80/images/97452400-58b1-4982-aba2-29bec73e487c/tempfile20250605-69-udkrvg.png" alt="Cilium Ingress Controller" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/ed925e87-d542-441f-a507-6da6826620cb" title="Cilium IPv6 Networking and Observability"><img src="https://images.credly.com/size/80x80/images/fb0a6e4c-55fa-41c2-ae43-3b1ebe7a921c/tempfile20250605-85-21t8t.png" alt="Cilium IPv6 Networking and Observability" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/aaf501ac-2ccf-485c-b976-4861815f7ce6" title="Cilium Getting Started"><img src="https://images.credly.com/size/80x80/images/d74820be-3dba-40b9-a254-a8e7381bf63d/tempfile20250605-64-wqikcw.png" alt="Cilium Getting Started" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/aea3eb59-9bea-4a31-a1c3-315755fb26ad" title="GitOps at Scale"><img src="https://images.credly.com/size/80x80/images/89046afe-b82b-4dc1-9c20-384ea505fd01/blob" alt="GitOps at Scale" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/c5c336dd-b4e8-4d73-bfe9-65268f1f69f2" title="GitOps Fundamentals"><img src="https://images.credly.com/size/80x80/images/fbd71e9c-07f7-4a8b-a874-2bf5001a6dbf/blob" alt="GitOps Fundamentals" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/c2872a4c-4d78-4e83-b799-36d203fad483" title="LFS460: Kubernetes Security Fundamentals"><img src="https://images.credly.com/size/80x80/images/c0530bf5-afe6-4d28-9883-1f97645e4211/blob" alt="LFS460: Kubernetes Security Fundamentals" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/d0e3043e-4d3a-4af1-9dc4-dbaadd4a8e88" title="LFS458: Kubernetes Administration"><img src="https://images.credly.com/size/80x80/images/20936872-ca23-44da-a4bc-db39db3468b6/blob" alt="LFS458: Kubernetes Administration" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/4d2b1460-b7f4-41c3-a20e-91d2faacd701" title="LFD459: Kubernetes for App Developers"><img src="https://images.credly.com/size/80x80/images/debd8568-2b7c-4f94-a99d-a47e2c37ce6d/blob" alt="LFD459: Kubernetes for App Developers" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/9d947b2a-e186-40a0-bf4c-0d513ebab6d6" title="CKA: Certified Kubernetes Administrator"><img src="https://images.credly.com/size/80x80/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" alt="CKA: Certified Kubernetes Administrator" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/492ae49a-b546-4451-b90d-73451e078ed7" title="CKAD: Certified Kubernetes Application Developer"><img src="https://images.credly.com/size/80x80/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob" alt="CKAD: Certified Kubernetes Application Developer" width="80" height="80"></a>
 <!--END_SECTION:badges-->
 
 ## 💻 Technologies & Tools
